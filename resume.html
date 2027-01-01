@@ -4,68 +4,129 @@
 <meta charset="UTF-8">
 <title>Dhvanit Patel — Resume</title>
 <style>
-  @page { size: A4; margin: 14mm 16mm; }
-  body { font-family: Arial, Helvetica, sans-serif; color: #1a2233; margin: 0; font-size: 10.5pt; line-height: 1.35; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-  h1 { font-size: 25pt; margin: 0; letter-spacing: -0.5px; }
-  .role { color: #b45309; font-weight: bold; font-size: 13pt; margin: 4px 0 8px; }
-  .contact { color: #475569; font-size: 10pt; border-bottom: 3px solid #f59e0b; padding-bottom: 12px; }
-  .contact a { color: #475569; text-decoration: none; }
-  h2 { font-size: 12pt; text-transform: uppercase; letter-spacing: 1.5px; color: #92400e; margin: 14px 0 6px; }
-  p { margin: 0 0 8px; }
-  ul { margin: 4px 0 10px; padding-left: 18px; }
-  li { margin-bottom: 3px; }
-  .proj { margin-bottom: 12px; }
-  .proj b { font-size: 11.5pt; }
-  .tech { color: #b45309; font-weight: bold; font-size: 9.5pt; }
-  .skills span { display: inline-block; background: #fef3c7; border: 1px solid #fcd34d; border-radius: 12px; padding: 2px 10px; margin: 0 4px 6px 0; font-size: 10pt; font-weight: bold; }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body { margin: 0; font-family: 'Liberation Sans', 'Noto Sans', sans-serif; color: #111; }
+.page { width: 210mm; min-height: 297mm; padding: 10mm 14mm 7mm; position: relative;
+  background-image: linear-gradient(#eee 1px, transparent 1px), linear-gradient(90deg, #eee 1px, transparent 1px);
+  background-size: 14mm 14mm; }
+a { color: #111; text-decoration: none; }
+.top { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px solid #111; padding-bottom: 4mm; }
+h1 { font-size: 27pt; line-height: .95; margin: 0; letter-spacing: -1px; font-weight: 700; text-transform: uppercase; }
+.role { font-size: 12.5pt; font-weight: 700; margin-top: 2mm; }
+.role span { background: #111; color: #fff; padding: .6mm 2.4mm; border-radius: 10mm; font-size: 9pt; vertical-align: 2px; margin-left: 2mm; }
+.dp { background: #111; color: #fff; font-weight: 700; font-size: 16pt; padding: 3mm 3.4mm; border-radius: 2mm; letter-spacing: -1px; }
+.contact { font-size: 9.5pt; margin-top: 2.6mm; line-height: 1.55; }
+.contact b { text-transform: uppercase; font-size: 8.5pt; letter-spacing: .6px; }
+h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: 2px; margin: 4mm 0 1.6mm;
+  display: flex; align-items: center; gap: 3mm; }
+h2::after { content: ""; flex: 1; border-top: 1.6px solid #111; }
+p { font-size: 10pt; line-height: 1.38; margin: 0; }
+.skills { display: flex; gap: 6mm; }
+.skills div { flex: 1; }
+.skills h3 { font-size: 9pt; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 1.4mm; }
+.chips span { display: inline-block; border: 1.4px solid #111; border-radius: 10mm; padding: .5mm 2.6mm;
+  font-size: 9pt; font-weight: 700; margin: 0 1.2mm 1.6mm 0; background: #fff; }
+.proj { margin-bottom: 2.6mm; break-inside: avoid; }
+.proj-head { display: flex; justify-content: space-between; align-items: baseline; }
+.proj h3 { font-size: 11.5pt; margin: 0; }
+.status { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+  border: 1.4px solid #111; border-radius: 10mm; padding: .4mm 2.4mm; background: #fff; white-space: nowrap; }
+.status.live { background: #111; color: #fff; }
+.tech { font-size: 9pt; font-weight: 700; margin: .6mm 0 1mm; }
+.tech a { font-weight: 400; text-decoration: underline; }
+ul { margin: 0; padding-left: 4.6mm; }
+li { font-size: 10pt; line-height: 1.36; margin-bottom: .7mm; }
+.two { display: flex; gap: 8mm; }
+.two > div { flex: 1; }
+.foot { margin-top: 4mm; border-top: 3px solid #111; padding-top: 2.6mm; font-size: 9.5pt;
+  display: flex; justify-content: space-between; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>Dhvanit Patel</h1>
-  <div class="role">Flutter &amp; Python Developer — Available for Freelance Work</div>
-  <div class="contact">
-    Ahmedabad, Gujarat, India &nbsp;|&nbsp; <a href="mailto:dhvanitp2022@gmail.com">dhvanitp2022@gmail.com</a><br>
-    GitHub: <a href="https://github.com/dhvanit2005">github.com/dhvanit2005</a> &nbsp;|&nbsp;
-    LinkedIn: <a href="https://www.linkedin.com/in/dhvanitpatel-ce/">linkedin.com/in/dhvanitpatel-ce</a> &nbsp;|&nbsp;
-    Instagram: <a href="https://www.instagram.com/pateldhvanit20000/">@pateldhvanit20000</a>
+<div class="page">
+  <div class="top">
+    <div>
+      <h1>Dhvanit Patel</h1>
+      <div class="role">Flutter &amp; Python Developer <span>Available for freelance work</span></div>
+      <div class="contact">
+        Ahmedabad, Gujarat, India &nbsp;·&nbsp; <a href="mailto:dhvanitp2022@gmail.com">dhvanitp2022@gmail.com</a><br>
+        <b>Portfolio</b> <a href="https://dhvanit2005.github.io/portfolio/">dhvanit2005.github.io/portfolio</a> &nbsp;·&nbsp;
+        <b>GitHub</b> <a href="https://github.com/dhvanit2005">github.com/dhvanit2005</a><br>
+        <b>LinkedIn</b> <a href="https://www.linkedin.com/in/dhvanitpatel-ce/">linkedin.com/in/dhvanitpatel-ce</a> &nbsp;·&nbsp;
+        <b>Instagram</b> <a href="https://www.instagram.com/pateldhvanit20000/">@pateldhvanit20000</a>
+      </div>
+    </div>
+    <div class="dp">DP</div>
   </div>
 
   <h2>Summary</h2>
-  <p>Final-year Computer Engineering student (Semester 8) at Shree Swaminarayan Institute of Technology who builds practical projects and learns by doing. I develop mobile apps with Flutter and Firebase and web applications with Python and Flask, and I am available for freelance app and web development work.</p>
+  <p>Final-year Computer Engineering student (Semester 8) at Shree Swaminarayan Institute of Technology, Ahmedabad, who builds practical apps and websites — from a full taxi-booking platform to a travel guide covering all of India. My focus is mobile apps with Flutter and Firebase, and web development with Python and Flask. Every project below started as a real problem and became working software.</p>
 
   <h2>Skills</h2>
   <div class="skills">
-    <span>Python</span><span>Flask</span><span>Flutter</span><span>Dart</span><span>Firebase</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git &amp; GitHub</span>
+    <div><h3>Mobile</h3><div class="chips"><span>Flutter</span><span>Dart</span><span>Android</span><span>Google Maps</span></div></div>
+    <div><h3>Web &amp; Backend</h3><div class="chips"><span>Python</span><span>Flask</span><span>SQLite</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+    <div><h3>Backend &amp; Tools</h3><div class="chips"><span>Firebase</span><span>Firestore</span><span>Auth</span><span>Git &amp; GitHub</span><span>GitHub Pages</span></div></div>
   </div>
 
   <h2>Projects</h2>
+
   <div class="proj">
-    <b>Taxiwala App</b> &nbsp;<span class="tech">Flutter · Dart · Firebase · Firestore</span>
+    <div class="proj-head"><h3>Taxiwala App — Taxi-Booking Platform</h3><span class="status">In Testing</span></div>
+    <div class="tech">Flutter · Dart · Firebase · Firestore · Google Maps &nbsp;·&nbsp; <a href="https://github.com/dhvanit2005/taxiwala-app">github.com/dhvanit2005/taxiwala-app</a></div>
     <ul>
-      <li>Cab-booking platform where every user can post and accept bookings, with contact details revealed only after acceptance.</li>
-      <li>Anti-fraud document verification (Aadhaar, driving licence, RC book, car photo, selfie) with accounts activated only after approval.</li>
-      <li>Separate web admin control panel for verification, user activation/deactivation and booking activity.</li>
-    </ul>
-  </div>
-  <div class="proj">
-    <b>Suyatra Cabs</b> &nbsp;<span class="tech">Python · Flask · SQLite · HTML/CSS</span>
-    <ul>
-      <li>Responsive cab-booking website for local, airport and outstation travel.</li>
-      <li>SQLite-backed booking and contact enquiry flows. Code: github.com/dhvanit2005/suyatra-cabs-flask</li>
-    </ul>
-  </div>
-  <div class="proj">
-    <b>Itihasverse</b> &nbsp;<span class="tech">YouTube · Short-form Video</span>
-    <ul>
-      <li>Devotional short-video channel (itihasverse.4) — daily bhagwan reels, mantra shorts and long-form films.</li>
+      <li>Complete cab-booking platform with one unified user type — anyone can post and accept bookings, with contact details revealed only after acceptance.</li>
+      <li>Anti-fraud document verification (Aadhaar, licence, RC book, car photo, selfie) with admin-approved activation, live driver location (background GPS), ratings, earnings, notifications, and a separate web admin control panel.</li>
     </ul>
   </div>
 
-  <h2>Education</h2>
-  <p><b>B.E. Computer Engineering</b> — Shree Swaminarayan Institute of Technology<br>
-  Final year, Semester 8 (currently pursuing)</p>
+  <div class="proj">
+    <div class="proj-head"><h3>India Travel Guide — for Patel Taxi</h3><span class="status live">Live Website</span></div>
+    <div class="tech">HTML · CSS · JavaScript · Interactive Maps · GitHub Pages &nbsp;·&nbsp; <a href="https://dhvanit2005.github.io/india-travel-guide/">dhvanit2005.github.io/india-travel-guide</a></div>
+    <ul>
+      <li>Customer-facing guide covering 36 states/UTs, 129+ districts and 225+ places: tap a state on the interactive map, open its districts, then explore places with photos and full details.</li>
+      <li>Search, filters, Top 10, timings/fee/best-season/weather per place, My Trip planner, 7 itineraries, Book Taxi fare estimate with WhatsApp enquiry.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-head"><h3>Suyatra Cabs — Cab-Booking Website</h3><span class="status">Web App</span></div>
+    <div class="tech">Python · Flask · SQLite · HTML/CSS &nbsp;·&nbsp; <a href="https://github.com/dhvanit2005/suyatra-cabs-flask">github.com/dhvanit2005/suyatra-cabs-flask</a></div>
+    <ul>
+      <li>Responsive booking website for local, airport and outstation travel, with real booking and contact enquiries saved to a SQLite database.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-head"><h3>Portfolio Website</h3><span class="status live">Live Website</span></div>
+    <div class="tech">HTML · CSS · JavaScript · GitHub Pages &nbsp;·&nbsp; <a href="https://dhvanit2005.github.io/portfolio/">dhvanit2005.github.io/portfolio</a></div>
+    <ul>
+      <li>Black-and-white pro-level portfolio with real live websites embedded inside phone and laptop frames, project filtering, and a bold monochrome editorial design — one fast, self-contained page.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-head"><h3>Itihasverse — YouTube Channel</h3><span class="status live">Live on YouTube</span></div>
+    <div class="tech">YouTube Shorts · Video Editing · Content Strategy &nbsp;·&nbsp; <a href="https://www.youtube.com/@itihasverse.4">youtube.com/@itihasverse.4</a></div>
+    <ul>
+      <li>Devotional short-video channel with daily bhagwan reels, mantra shorts, lyric videos and long-form films — hooks, thumbnails, captions and posting strategy handled end to end.</li>
+    </ul>
+  </div>
+
+  <div class="two">
+    <div>
+      <h2>Education</h2>
+      <p><b>B.E. Computer Engineering</b> — Final year, Semester 8 (currently pursuing)<br>
+      Shree Swaminarayan Institute of Technology, Ahmedabad</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <p>Mobile apps (Flutter + Firebase) · Websites &amp; web apps (Flask, databases) · Short-form content &amp; reels</p>
+    </div>
+  </div>
+
+  <div class="foot"><span><b>Dhvanit Patel</b> · Ahmedabad, Gujarat</span><span>Open to freelance app &amp; web projects</span></div>
 </div>
 </body>
 </html>
